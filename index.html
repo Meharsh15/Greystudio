@@ -763,7 +763,7 @@ details p a,.ci a{color:#fff;border-bottom:1px solid rgba(115,224,255,.5)}
 <script>
 (function(){
 var d=document;
-d.getElementById('yr').textContent='2027';
+d.getElementById('yr').textContent=new Date().getFullYear();
 // flower petals
 var s=d.getElementById('fl'),h='';
 for(var i=0;i<8;i++){h+='<path transform="rotate('+(i*45)+')" d="M0 0C-38 -40 -48 -110 -22 -160C-8 -185 12 -185 22 -160C48 -110 38 -40 0 0Z" fill="url(#g1)" opacity="'+(i%2?'.82':'1')+'"/>';}

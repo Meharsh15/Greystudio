@@ -28,6 +28,13 @@ Greystudio runs four connected places. Use them like this:
 - Content creation: scripts, visuals and posts
 - Printing: through Greystudio Print
 
+## Starting prices (INR, from the service catalogue; final quote depends on requirements)
+- Website development from 10,000; mobile application from 30,000; customized software from 45,000; marketing and CRM from 60,000
+- Graphic design from 3,000; logo design from 20,000; publicity design from 4,000; branding design from 5,000
+- Content creation from 10,000; video advertisement from 45,000; video editing from 4,000; viral reels / concept from 5,000
+- Visiting cards 1000 qty from 950; pamphlets A5 1000 qty from 15,000; calendars 160 to 395 per piece; product print 80 to 250 per piece
+- Vinyl sticker from 250 per sq ft; custom sticker 2x2 500 qty from 1,625; store branding from 260 per sq ft; sunboard branding 250 to 300 per sq ft
+
 ## Where to send a person
 - Needs printing: https://print.greystudio.online/
 - Wants to see everything we do: https://www.greystudio.online/service-book/
